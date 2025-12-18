@@ -1,7 +1,7 @@
 [project]
 name = "pjigrad"
 version = "0.1.0"
-description = ""
+description = "A reimplementation of karpathy's micrograd project.'"
 authors = [
     {name = "Paul J. Iutzi",email = "pji@mac.com"}
 ]
